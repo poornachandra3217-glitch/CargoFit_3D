@@ -1,0 +1,51 @@
+id,name,length_m,width_m,height_m,weight_kg,profit_inr,rotation,stackable
+C001,Office desk crate,1.675,0.881,0.877,108,6118,1,0
+C002,LED television pallet,1.262,0.657,1.028,120,7550,0,1
+C003,Steel tooling crate,1.155,0.882,0.533,513,6082,1,1
+C004,Pump assembly,1.101,1.041,0.839,354,7516,0,0
+C005,Clothing cartons,1.014,0.838,0.679,80,4867,1,1
+C006,Cookware pallet,1.228,1.04,0.811,153,5833,1,1
+C007,Oversized conveyor beam,6.4,0.4,0.4,90,4741,1,1
+C008,Server equipment,1.023,0.783,1.189,249,11963,0,0
+C009,Ceramic tile pallet,1.077,1.019,0.513,557,7434,0,1
+C010,Home appliance crate,0.964,0.899,1.21,142,8719,0,0
+C011,Machine enclosure,2.508,1.191,1.364,449,9652,1,0
+C012,Upholstered sofa,2.301,1.128,1.052,115,7758,0,0
+C013,Office desk crate,1.525,0.886,0.81,90,5339,1,0
+C014,LED television pallet,1.517,0.688,0.926,118,6153,0,1
+C015,Steel tooling crate,1.231,0.796,0.59,465,6070,1,1
+C016,Pump assembly,1.166,1.008,0.775,329,7598,0,0
+C017,Clothing cartons,1.162,0.694,0.599,77,4689,1,1
+C018,Overweight press assembly,1.292,1.016,0.764,5650,4839,1,1
+C019,Flat pack wardrobe,2.358,0.659,0.388,104,4171,1,1
+C020,Server equipment,1.12,0.754,1.06,220,9551,0,0
+C021,Ceramic tile pallet,1.118,0.92,0.554,467,7669,0,1
+C022,Home appliance crate,1.052,0.952,1.364,148,6263,0,0
+C023,Machine enclosure,2.514,1.232,1.451,385,9394,1,0
+C024,Upholstered sofa,2.522,0.986,0.977,130,8029,0,0
+C025,Office desk crate,1.656,0.761,0.754,105,5443,1,0
+C026,LED television pallet,1.553,0.6,0.881,119,7918,0,1
+C027,Steel tooling crate,1.207,0.874,0.525,392,5579,1,1
+C028,Pump assembly,1.172,0.927,0.767,338,9944,0,0
+C029,Clothing cartons,1.139,0.804,0.586,91,4918,1,1
+C030,Cookware pallet,1.173,0.904,0.755,155,6544,1,1
+C031,Flat pack wardrobe,2.13,0.612,0.405,97,3898,1,1
+C032,Server equipment,1.103,0.901,1.194,240,12780,0,0
+C033,Ceramic tile pallet,1.046,0.893,0.607,508,7038,0,1
+C034,Home appliance crate,1.014,0.855,1.345,125,8878,0,0
+C035,Machine enclosure,2.172,1.386,1.407,409,12250,1,0
+C036,Upholstered sofa,2.585,1.089,1.108,151,7115,0,0
+C037,Office desk crate,1.413,0.881,0.815,109,4911,1,0
+C038,LED television pallet,1.436,0.732,0.978,105,5817,0,1
+C039,Steel tooling crate,1.222,0.808,0.543,525,4594,1,1
+C040,Pump assembly,1.219,0.954,0.781,360,7780,0,0
+C041,Clothing cartons,1.111,0.722,0.678,71,4268,1,1
+C042,Cookware pallet,1.139,0.921,0.872,177,7033,1,1
+C043,Flat pack wardrobe,2.138,0.608,0.344,100,5376,1,1
+C044,Server equipment,1.147,0.828,1.159,243,9067,0,0
+C045,Ceramic tile pallet,1.262,0.909,0.515,464,7076,0,1
+C046,Home appliance crate,1.028,0.899,1.413,118,9330,0,0
+C047,Machine enclosure,2.365,1.309,1.211,359,9443,1,0
+C048,Upholstered sofa,2.357,1.179,1.037,137,7484,0,0
+C049,Office desk crate,1.528,0.804,0.863,95,3934,1,0
+C050,LED television pallet,1.265,0.618,1.049,105,7543,0,1

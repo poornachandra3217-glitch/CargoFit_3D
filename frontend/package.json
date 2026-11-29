@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "chart.js": "^4.6.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0",
+    "vite": "^8.4.0"
+  },
+  "name": "cargofit-3d",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --strictPort",
+    "build": "vite build"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
