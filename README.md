@@ -1,3 +1,4 @@
+
 # CargoFit 3D
 
 A local Design and Analysis of Algorithms project for selecting and placing profitable truck cargo. It uses React, Vite, Tailwind CSS, Three.js, Chart.js, FastAPI and SQLite.
